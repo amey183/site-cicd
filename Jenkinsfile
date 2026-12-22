@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "<your-dockerhub-username>/site-cicd"
+        DOCKER_IMAGE = "ashikacdac/site-cicd"
         IMAGE_TAG    = "v${BUILD_NUMBER}"
     }
 
