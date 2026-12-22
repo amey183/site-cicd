@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "ashikacdac/site-cicd"
+        DOCKER_IMAGE = "anshikacdac/site-cicd"
         IMAGE_TAG    = "v${BUILD_NUMBER}"
     }
 
